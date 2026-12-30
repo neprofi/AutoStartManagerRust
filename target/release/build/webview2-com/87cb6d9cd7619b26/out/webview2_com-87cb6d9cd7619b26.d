@@ -1,0 +1,10 @@
+C:\Users\ando0\Downloads\AutoStartManager\target\release\build\webview2-com/87cb6d9cd7619b26\out\webview2_com-87cb6d9cd7619b26.d: C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\lib.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\callback.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\options.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\pwstr.rs
+
+C:\Users\ando0\Downloads\AutoStartManager\target\release\build\webview2-com/87cb6d9cd7619b26\out\libwebview2_com-87cb6d9cd7619b26.rlib: C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\lib.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\callback.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\options.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\pwstr.rs
+
+C:\Users\ando0\Downloads\AutoStartManager\target\release\build\webview2-com/87cb6d9cd7619b26\out\libwebview2_com-87cb6d9cd7619b26.rmeta: C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\lib.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\callback.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\options.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\pwstr.rs
+
+C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\lib.rs:
+C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\callback.rs:
+C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\options.rs:
+C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\webview2-com-0.33.0\src\pwstr.rs:

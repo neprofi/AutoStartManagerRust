@@ -1,0 +1,39 @@
+2026-12-30 16:27:51.825: [INFO] CurrentProfilePath: C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default
+2026-12-30 16:27:51.825: [INFO] Profiles total count: 1
+2026-12-30 16:27:51.825: [INFO] Profile: name=Профиль 1 path=C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default lastActive=null
+2026-12-30 16:27:51.825: [INFO] LastUsedProfileDir: C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default
+2026-12-30 16:27:51.825: [INFO] OnDoneLoading sync enabled: 0
+2026-12-30 16:27:51.825: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-30 16:27:51.825: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-30 16:27:51.825: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 16:31:19.982: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 16:31:40.938: [INFO] CurrentProfilePath: C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default
+2026-12-30 16:31:40.938: [INFO] Profiles total count: 1
+2026-12-30 16:31:40.938: [INFO] Profile: name=Профиль 1 path=C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default lastActive=2026-12-30T16:31:18.379Z
+2026-12-30 16:31:40.938: [INFO] LastUsedProfileDir: C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default
+2026-12-30 16:31:40.938: [INFO] MostRecentlyActiveProfile: name=Профиль 1 path=C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default lastActive=2026-12-30T16:31:18.379Z
+2026-12-30 16:31:40.938: [INFO] OnDoneLoading sync enabled: 0
+2026-12-30 16:31:40.938: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-30 16:31:40.938: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-30 16:31:40.938: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 16:39:55.083: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 16:40:12.714: [INFO] CurrentProfilePath: C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default
+2026-12-30 16:40:12.714: [INFO] Profiles total count: 1
+2026-12-30 16:40:12.714: [INFO] Profile: name=Профиль 1 path=C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default lastActive=2026-12-30T16:39:53.931Z
+2026-12-30 16:40:12.714: [INFO] LastUsedProfileDir: C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default
+2026-12-30 16:40:12.714: [INFO] MostRecentlyActiveProfile: name=Профиль 1 path=C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default lastActive=2026-12-30T16:39:53.931Z
+2026-12-30 16:40:12.714: [INFO] OnDoneLoading sync enabled: 0
+2026-12-30 16:40:12.714: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-30 16:40:12.714: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-30 16:40:12.714: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 16:42:21.256: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 16:42:44.918: [INFO] CurrentProfilePath: C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default
+2026-12-30 16:42:44.918: [INFO] Profiles total count: 1
+2026-12-30 16:42:44.918: [INFO] Profile: name=Профиль 1 path=C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default lastActive=2026-12-30T16:42:20.415Z
+2026-12-30 16:42:44.918: [INFO] LastUsedProfileDir: C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default
+2026-12-30 16:42:44.918: [INFO] MostRecentlyActiveProfile: name=Профиль 1 path=C:\Users\ando0\Downloads\AutoStartManager\target\release\AutoStartManager.exe.WebView2\EBWebView\Default lastActive=2026-12-30T16:42:20.415Z
+2026-12-30 16:42:44.918: [INFO] OnDoneLoading sync enabled: 0
+2026-12-30 16:42:44.918: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-30 16:42:44.918: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-30 16:42:44.918: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 16:43:14.532: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

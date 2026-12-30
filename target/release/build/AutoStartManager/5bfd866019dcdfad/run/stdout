@@ -1,0 +1,15 @@
+cargo:rerun-if-changed=index.html
+cargo:rerun-if-changed=icon.ico
+cargo:rerun-if-changed=admin.manifest
+cargo:rerun-if-changed=build.rs
+Selected RC path: 'C:\Program Files (x86)\Windows Kits\10\bin\10.0.28000.0\x64\rc.exe'
+RC Output:
+Microsoft (R) Windows (R) Resource Compiler Version 10.0.10011.16384
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+------
+RC Error:
+
+------
+cargo:rustc-link-arg=C:\Users\ando0\Downloads\AutoStartManager\target\release\build\AutoStartManager/5bfd866019dcdfad\out\main_res.res

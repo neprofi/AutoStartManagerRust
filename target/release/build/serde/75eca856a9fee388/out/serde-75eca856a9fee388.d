@@ -1,0 +1,14 @@
+C:\Users\ando0\Downloads\AutoStartManager\target\release\build\serde/75eca856a9fee388\out\serde-75eca856a9fee388.d: C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs C:\Users\ando0\Downloads\AutoStartManager\target\release\build\serde/53233c6bdc97a64b\out/private.rs
+
+C:\Users\ando0\Downloads\AutoStartManager\target\release\build\serde/75eca856a9fee388\out\libserde-75eca856a9fee388.rlib: C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs C:\Users\ando0\Downloads\AutoStartManager\target\release\build\serde/53233c6bdc97a64b\out/private.rs
+
+C:\Users\ando0\Downloads\AutoStartManager\target\release\build\serde/75eca856a9fee388\out\libserde-75eca856a9fee388.rmeta: C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs C:\Users\ando0\Downloads\AutoStartManager\target\release\build\serde/53233c6bdc97a64b\out/private.rs
+
+C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs:
+C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs:
+C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs:
+C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs:
+C:\Users\ando0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs:
+C:\Users\ando0\Downloads\AutoStartManager\target\release\build\serde/53233c6bdc97a64b\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\ando0\\Downloads\\AutoStartManager\\target\\release\\build\\serde/53233c6bdc97a64b\\out
